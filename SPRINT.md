@@ -1,5 +1,15 @@
 # SPRINT (2026-11-28)
 
+## Goal
+
+(nháp, chờ user xác nhận)
+
+Reproduce check of the open numpy issues on numpy 2.5.5: the user grades the rows by hand.
+
+## Done when
+
+(chờ user điền)
+
 ## Doing
 - Reproduce check on numpy 2.5.5: all 1917 open issues processed (2026-11-18); the user grades rows by hand.
 
